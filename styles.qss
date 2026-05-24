@@ -1,0 +1,198 @@
+#sidebar {
+    background-color: rgba(255, 255, 255, 100);
+    border-right: 1px solid rgba(255, 182, 193, 100);
+    padding: 15px 10px;
+}
+
+#sidebar QLabel {
+    color: #2c3e50;
+    background-color: transparent;
+    font-weight: 500;
+}
+
+#sidebar QPushButton {
+    background-color: rgba(255, 255, 255, 200);
+    color: #444444;
+    border: 1px solid rgba(255, 182, 193, 150);
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 2px 0;
+}
+
+#sidebar QPushButton:hover {
+    background-color: rgba(255, 240, 245, 230);
+    border-color: rgba(255, 182, 193, 200);
+}
+
+#sidebar QPushButton:checked {
+    background-color: rgba(255, 240, 245, 230);
+    border-color: rgba(255, 182, 193, 200);
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+
+QLineEdit {
+    background-color: rgba(255, 255, 255, 220);
+    border: 2px solid rgba(255, 182, 193, 180);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 13px;
+    color: #333;
+    font-family: 'Georgia';
+}
+
+QLineEdit:focus {
+    background-color: rgba(255, 255, 255, 255);
+    border: 2px solid rgba(255, 105, 180, 180);
+}
+
+
+QPushButton {
+    background-color: rgba(255, 255, 255, 200);
+    color: #444444;
+    border: 1px solid rgba(255, 182, 193, 150);
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Segoe UI';
+}
+
+QPushButton:hover {
+    background-color: rgba(255, 240, 245, 230);
+    border-color: rgba(255, 182, 193, 200);
+}
+
+
+QTableView {
+    background-color: rgba(255, 255, 255, 200);
+    border: 1px solid rgba(234, 179, 202, 150);
+    border-radius: 6px;
+    gridline-color: rgba(234, 179, 202, 100);
+}
+
+
+QTableView::item:selected {
+    background-color: rgba(74, 144, 217, 150);
+}
+
+
+FigureCanvasQTAgg {
+    background-color: rgba(255, 255, 255, 200);
+    border: 1px solid rgba(234, 179, 202, 150);
+    border-radius: 6px;
+    gridline-color: rgba(234, 179, 202, 100);
+}
+
+
+#main_title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2c3e50;
+    background-color: rgba(255, 255, 255, 220);
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 182, 193, 200);
+    font-family: 'Georgia';
+}
+
+#role_label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #4a90d9;
+    background-color: rgba(255, 255, 255, 200);
+    padding: 8px 15px;
+    border-radius: 6px;
+    border: 1px solid rgba(74, 144, 217, 150);
+}
+
+#page_title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2c3e50;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 180);
+    border-radius: 8px;
+    font-family: 'Georgia';
+}
+
+QDateEdit {
+    background-color: rgba(255, 255, 255, 220);
+    border: 2px solid rgba(255, 182, 193, 180);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 13px;
+    color: #333;
+    min-width: 30px;
+}
+
+QDateEdit::drop-down {
+    border: none;
+    width: 10px;
+    border-radius: 0px 8px 8px 0px;
+    background-color: rgba(255, 182, 193, 100);
+}
+
+
+QCalendarWidget {
+    background-color: rgba(255, 255, 255, 255);
+    border: 2px solid rgba(255, 182, 193, 200);
+    border-radius: 10px;
+    font-family: "Georgia", sans-serif;
+    font-size: 12px;
+}
+
+QCalendarWidget QMenu {
+    background-color: rgba(255, 255, 255, 255);
+    border: 1px solid rgba(255, 182, 193, 150);
+    border-radius: 5px;
+}
+
+QCalendarWidget QSpinBox {
+    background-color: rgba(255, 255, 255, 255);
+    border: 1px solid rgba(255, 182, 193, 150);
+    border-radius: 4px;
+    padding: 3px;
+    color: #333;
+}
+
+QCalendarWidget QWidget {
+    background-color: rgba(255, 255, 255, 255);
+}
+
+QCalendarWidget QAbstractItemView {
+    background-color: rgba(255, 255, 255, 255);
+    color: #333;
+    selection-background-color: rgba(255, 182, 193, 150);
+}
+
+QCalendarWidget QToolButton {
+    background-color: rgba(255, 240, 245, 200);
+    color: #333;
+    border: 1px solid rgba(255, 182, 193, 150);
+    border-radius: 5px;
+    font-size: 12px;
+    padding: 5px;
+}
+
+QCalendarWidget QToolButton:hover {
+    background-color: rgba(255, 182, 193, 150);
+}
+
+
+#combo {
+    background-color: rgba(255, 255, 255, 220);
+    border: 2px solid rgba(255, 182, 193, 180);
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: #333;
+    font-family: 'Georgia';
+}
+
+#combo::drop-down {
+    border: none;
+}
+
